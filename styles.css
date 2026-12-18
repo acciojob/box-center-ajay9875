@@ -1,1 +1,20 @@
 /*  your css code here. If applicable */
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+.box {
+	position: absolute;
+	background: lightblue;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	width: 200px;
+	height: 200px;
+	color: purple;
+	display: flex;
+	text-align: center;
+	align-items: center;
+	justify-content: center;
+	border: 2px solid black;
+}
